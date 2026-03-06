@@ -14,6 +14,4 @@ Arquivos que o .NET criou para mim:
 2. `SistemaExpert.csproj`: As configurações do meu projeto.
 
 ## 📸 Evidência de Execução
-![Print do terminal rodando o projeto](./minha-evidencia.png)
-
 <img width="546" height="516" alt="image" src="https://github.com/user-attachments/assets/171c573b-8ea2-4d2b-9a3f-040bd68170e9" />
